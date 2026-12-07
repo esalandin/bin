@@ -13,5 +13,6 @@ pathadd() {
 
 pathadd "$HOME/bin"
 pathadd "$HOME/workspace/bin"
+pathadd "/opt/homebrew/bin"
 
 unset -f pathadd
